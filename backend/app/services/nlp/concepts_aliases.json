@@ -1,1 +1,2852 @@
-{}
+{
+  "abdominal pain": {
+    "code": "D000005",
+    "concept_type": "symptom",
+    "label_en": "Abdominal Pain",
+    "ontology": "MeSH"
+  },
+  "accident vasculaire cérébral": {
+    "code": "D020521",
+    "concept_type": "disease",
+    "label_en": "Stroke",
+    "ontology": "MeSH"
+  },
+  "acetaminophen": {
+    "code": "D000082",
+    "concept_type": "drug",
+    "label_en": "Acetaminophen",
+    "ontology": "MeSH"
+  },
+  "acide folique": {
+    "code": "D005492",
+    "concept_type": "drug",
+    "label_en": "Folic Acid",
+    "ontology": "MeSH"
+  },
+  "acido folico": {
+    "code": "D005492",
+    "concept_type": "drug",
+    "label_en": "Folic Acid",
+    "ontology": "MeSH"
+  },
+  "adolescent": {
+    "code": "D000329",
+    "concept_type": "population",
+    "label_en": "Adolescent",
+    "ontology": "MeSH"
+  },
+  "adolescente": {
+    "code": "D000329",
+    "concept_type": "population",
+    "label_en": "Adolescent",
+    "ontology": "MeSH"
+  },
+  "adolescentes": {
+    "code": "D000329",
+    "concept_type": "population",
+    "label_en": "Adolescent",
+    "ontology": "MeSH"
+  },
+  "adolescents": {
+    "code": "D000329",
+    "concept_type": "population",
+    "label_en": "Adolescent",
+    "ontology": "MeSH"
+  },
+  "adult": {
+    "code": "D000328",
+    "concept_type": "population",
+    "label_en": "Adult",
+    "ontology": "MeSH"
+  },
+  "adulte": {
+    "code": "D000328",
+    "concept_type": "population",
+    "label_en": "Adult",
+    "ontology": "MeSH"
+  },
+  "adultes": {
+    "code": "D000328",
+    "concept_type": "population",
+    "label_en": "Adult",
+    "ontology": "MeSH"
+  },
+  "adults": {
+    "code": "D000328",
+    "concept_type": "population",
+    "label_en": "Adult",
+    "ontology": "MeSH"
+  },
+  "african trypanosomiasis": {
+    "code": "D014353",
+    "concept_type": "disease",
+    "label_en": "Trypanosomiasis, African",
+    "ontology": "MeSH"
+  },
+  "aids": {
+    "code": "D006678",
+    "concept_type": "disease",
+    "label_en": "HIV Infections",
+    "ontology": "MeSH"
+  },
+  "albendazole": {
+    "code": "D000477",
+    "concept_type": "drug",
+    "label_en": "Albendazole",
+    "ontology": "MeSH"
+  },
+  "aleitamento materno": {
+    "code": "D001938",
+    "concept_type": "intervention",
+    "label_en": "Breast Feeding",
+    "ontology": "MeSH"
+  },
+  "allaitement": {
+    "code": "D001938",
+    "concept_type": "intervention",
+    "label_en": "Breast Feeding",
+    "ontology": "MeSH"
+  },
+  "allaitement maternel": {
+    "code": "D001938",
+    "concept_type": "intervention",
+    "label_en": "Breast Feeding",
+    "ontology": "MeSH"
+  },
+  "amaigrissement": {
+    "code": "D015431",
+    "concept_type": "symptom",
+    "label_en": "Weight Loss",
+    "ontology": "MeSH"
+  },
+  "amibiase": {
+    "code": "D000562",
+    "concept_type": "disease",
+    "label_en": "Amoebiasis",
+    "ontology": "MeSH"
+  },
+  "amoebiase": {
+    "code": "D000562",
+    "concept_type": "disease",
+    "label_en": "Amoebiasis",
+    "ontology": "MeSH"
+  },
+  "amoebiasis": {
+    "code": "D000562",
+    "concept_type": "disease",
+    "label_en": "Amoebiasis",
+    "ontology": "MeSH"
+  },
+  "amoxicilina": {
+    "code": "D000659",
+    "concept_type": "drug",
+    "label_en": "Amoxicillin",
+    "ontology": "MeSH"
+  },
+  "amoxicillin": {
+    "code": "D000659",
+    "concept_type": "drug",
+    "label_en": "Amoxicillin",
+    "ontology": "MeSH"
+  },
+  "amoxicilline": {
+    "code": "D000659",
+    "concept_type": "drug",
+    "label_en": "Amoxicillin",
+    "ontology": "MeSH"
+  },
+  "amphotericin b": {
+    "code": "D000661",
+    "concept_type": "drug",
+    "label_en": "Amphotericin B",
+    "ontology": "MeSH"
+  },
+  "amphotéricine b": {
+    "code": "D000661",
+    "concept_type": "drug",
+    "label_en": "Amphotericin B",
+    "ontology": "MeSH"
+  },
+  "anemia": {
+    "code": "D000740",
+    "concept_type": "disease",
+    "label_en": "Anemia",
+    "ontology": "MeSH"
+  },
+  "anemia falciforme": {
+    "code": "D000755",
+    "concept_type": "disease",
+    "label_en": "Anemia, Sickle Cell",
+    "ontology": "MeSH"
+  },
+  "ankylostomiase": {
+    "code": "D006492",
+    "concept_type": "disease",
+    "label_en": "Hookworm Infections",
+    "ontology": "MeSH"
+  },
+  "ankylostomose": {
+    "code": "D006492",
+    "concept_type": "disease",
+    "label_en": "Hookworm Infections",
+    "ontology": "MeSH"
+  },
+  "anthrax": {
+    "code": "D000886",
+    "concept_type": "disease",
+    "label_en": "Anthrax",
+    "ontology": "MeSH"
+  },
+  "antiretroviral therapy": {
+    "code": "D017059",
+    "concept_type": "intervention",
+    "label_en": "Antiretroviral Therapy, Highly Active",
+    "ontology": "MeSH"
+  },
+  "antirétroviraux": {
+    "code": "D017059",
+    "concept_type": "intervention",
+    "label_en": "Antiretroviral Therapy, Highly Active",
+    "ontology": "MeSH"
+  },
+  "anémie": {
+    "code": "D000740",
+    "concept_type": "disease",
+    "label_en": "Anemia",
+    "ontology": "MeSH"
+  },
+  "anémie falciforme": {
+    "code": "D000755",
+    "concept_type": "disease",
+    "label_en": "Anemia, Sickle Cell",
+    "ontology": "MeSH"
+  },
+  "artemether": {
+    "code": "D017057",
+    "concept_type": "drug",
+    "label_en": "Artemether",
+    "ontology": "MeSH"
+  },
+  "artemisinin": {
+    "code": "D008163",
+    "concept_type": "drug",
+    "label_en": "Artemisinin",
+    "ontology": "MeSH"
+  },
+  "artemisinina": {
+    "code": "D008163",
+    "concept_type": "drug",
+    "label_en": "Artemisinin",
+    "ontology": "MeSH"
+  },
+  "artesunate": {
+    "code": "D018080",
+    "concept_type": "drug",
+    "label_en": "Artesunate",
+    "ontology": "MeSH"
+  },
+  "artémisinine": {
+    "code": "D008163",
+    "concept_type": "drug",
+    "label_en": "Artemisinin",
+    "ontology": "MeSH"
+  },
+  "artéméther": {
+    "code": "D017057",
+    "concept_type": "drug",
+    "label_en": "Artemether",
+    "ontology": "MeSH"
+  },
+  "artésunate": {
+    "code": "D018080",
+    "concept_type": "drug",
+    "label_en": "Artesunate",
+    "ontology": "MeSH"
+  },
+  "arv": {
+    "code": "D017059",
+    "concept_type": "intervention",
+    "label_en": "Antiretroviral Therapy, Highly Active",
+    "ontology": "MeSH"
+  },
+  "ascariasis": {
+    "code": "D001187",
+    "concept_type": "disease",
+    "label_en": "Ascariasis",
+    "ontology": "MeSH"
+  },
+  "ascaridiose": {
+    "code": "D001187",
+    "concept_type": "disease",
+    "label_en": "Ascariasis",
+    "ontology": "MeSH"
+  },
+  "ascariose": {
+    "code": "D001187",
+    "concept_type": "disease",
+    "label_en": "Ascariasis",
+    "ontology": "MeSH"
+  },
+  "ascaris lumbricoides": {
+    "code": "6252",
+    "concept_type": "pathogen",
+    "label_en": "Ascaris lumbricoides",
+    "ontology": "NCBI Taxonomy"
+  },
+  "asma": {
+    "code": "D001249",
+    "concept_type": "disease",
+    "label_en": "Asthma",
+    "ontology": "MeSH"
+  },
+  "asthma": {
+    "code": "D001249",
+    "concept_type": "disease",
+    "label_en": "Asthma",
+    "ontology": "MeSH"
+  },
+  "asthme": {
+    "code": "D001249",
+    "concept_type": "disease",
+    "label_en": "Asthma",
+    "ontology": "MeSH"
+  },
+  "asthénie": {
+    "code": "D005221",
+    "concept_type": "symptom",
+    "label_en": "Fatigue",
+    "ontology": "MeSH"
+  },
+  "avc": {
+    "code": "D020521",
+    "concept_type": "disease",
+    "label_en": "Stroke",
+    "ontology": "MeSH"
+  },
+  "azidothymidine": {
+    "code": "D015259",
+    "concept_type": "drug",
+    "label_en": "Zidovudine",
+    "ontology": "MeSH"
+  },
+  "azt": {
+    "code": "D015259",
+    "concept_type": "drug",
+    "label_en": "Zidovudine",
+    "ontology": "MeSH"
+  },
+  "bacille de koch": {
+    "code": "1773",
+    "concept_type": "pathogen",
+    "label_en": "Mycobacterium tuberculosis",
+    "ontology": "NCBI Taxonomy"
+  },
+  "bacillus anthracis": {
+    "code": "1392",
+    "concept_type": "pathogen",
+    "label_en": "Bacillus anthracis",
+    "ontology": "NCBI Taxonomy"
+  },
+  "bactrim": {
+    "code": "D014304",
+    "concept_type": "drug",
+    "label_en": "Trimethoprim-Sulfamethoxazole",
+    "ontology": "MeSH"
+  },
+  "bebé": {
+    "code": "D007223",
+    "concept_type": "population",
+    "label_en": "Infant",
+    "ontology": "MeSH"
+  },
+  "bilharzia": {
+    "code": "6181",
+    "concept_type": "pathogen",
+    "label_en": "Schistosoma",
+    "ontology": "NCBI Taxonomy"
+  },
+  "bilharziose": {
+    "code": "D012552",
+    "concept_type": "disease",
+    "label_en": "Schistosomiasis",
+    "ontology": "MeSH"
+  },
+  "bk": {
+    "code": "1773",
+    "concept_type": "pathogen",
+    "label_en": "Mycobacterium tuberculosis",
+    "ontology": "NCBI Taxonomy"
+  },
+  "blessures": {
+    "code": "D014947",
+    "concept_type": "disease",
+    "label_en": "Wounds and Injuries",
+    "ontology": "MeSH"
+  },
+  "blood transfusion": {
+    "code": "D001778",
+    "concept_type": "intervention",
+    "label_en": "Blood Transfusion",
+    "ontology": "MeSH"
+  },
+  "breast cancer": {
+    "code": "D001943",
+    "concept_type": "disease",
+    "label_en": "Breast Neoplasms",
+    "ontology": "MeSH"
+  },
+  "breastfeeding": {
+    "code": "D001938",
+    "concept_type": "intervention",
+    "label_en": "Breast Feeding",
+    "ontology": "MeSH"
+  },
+  "brucellose": {
+    "code": "D002006",
+    "concept_type": "disease",
+    "label_en": "Brucellosis",
+    "ontology": "MeSH"
+  },
+  "brucellosis": {
+    "code": "D002006",
+    "concept_type": "disease",
+    "label_en": "Brucellosis",
+    "ontology": "MeSH"
+  },
+  "buruli ulcer": {
+    "code": "D002007",
+    "concept_type": "disease",
+    "label_en": "Buruli Ulcer",
+    "ontology": "MeSH"
+  },
+  "cachexia": {
+    "code": "D002062",
+    "concept_type": "symptom",
+    "label_en": "Cachexia",
+    "ontology": "MeSH"
+  },
+  "cachexie": {
+    "code": "D002062",
+    "concept_type": "symptom",
+    "label_en": "Cachexia",
+    "ontology": "MeSH"
+  },
+  "cancer du col": {
+    "code": "D002583",
+    "concept_type": "disease",
+    "label_en": "Uterine Cervical Neoplasms",
+    "ontology": "MeSH"
+  },
+  "cancer du col de l'utérus": {
+    "code": "D002583",
+    "concept_type": "disease",
+    "label_en": "Uterine Cervical Neoplasms",
+    "ontology": "MeSH"
+  },
+  "cancer du foie": {
+    "code": "D006528",
+    "concept_type": "disease",
+    "label_en": "Carcinoma, Hepatocellular",
+    "ontology": "MeSH"
+  },
+  "cancer du sein": {
+    "code": "D001943",
+    "concept_type": "disease",
+    "label_en": "Breast Neoplasms",
+    "ontology": "MeSH"
+  },
+  "candida": {
+    "code": "5476",
+    "concept_type": "pathogen",
+    "label_en": "Candida",
+    "ontology": "NCBI Taxonomy"
+  },
+  "candidose": {
+    "code": "5476",
+    "concept_type": "pathogen",
+    "label_en": "Candida",
+    "ontology": "NCBI Taxonomy"
+  },
+  "carcinome hépatocellulaire": {
+    "code": "D006528",
+    "concept_type": "disease",
+    "label_en": "Carcinoma, Hepatocellular",
+    "ontology": "MeSH"
+  },
+  "cardiovascular diseases": {
+    "code": "D002318",
+    "concept_type": "disease",
+    "label_en": "Cardiovascular Diseases",
+    "ontology": "MeSH"
+  },
+  "cecite des rivières": {
+    "code": "D009855",
+    "concept_type": "disease",
+    "label_en": "Onchocerciasis",
+    "ontology": "MeSH"
+  },
+  "ceftriaxone": {
+    "code": "D013952",
+    "concept_type": "drug",
+    "label_en": "Ceftriaxone",
+    "ontology": "MeSH"
+  },
+  "cerebral malaria": {
+    "code": "D016766",
+    "concept_type": "disease",
+    "label_en": "Malaria, Cerebral",
+    "ontology": "MeSH"
+  },
+  "cervical cancer": {
+    "code": "D002583",
+    "concept_type": "disease",
+    "label_en": "Uterine Cervical Neoplasms",
+    "ontology": "MeSH"
+  },
+  "cesarean section": {
+    "code": "D002585",
+    "concept_type": "intervention",
+    "label_en": "Cesarean Section",
+    "ontology": "MeSH"
+  },
+  "cesariana": {
+    "code": "D002585",
+    "concept_type": "intervention",
+    "label_en": "Cesarean Section",
+    "ontology": "MeSH"
+  },
+  "charbon": {
+    "code": "D000886",
+    "concept_type": "disease",
+    "label_en": "Anthrax",
+    "ontology": "MeSH"
+  },
+  "chikungunya": {
+    "code": "D058602",
+    "concept_type": "disease",
+    "label_en": "Chikungunya",
+    "ontology": "MeSH"
+  },
+  "chikungunya virus": {
+    "code": "37124",
+    "concept_type": "pathogen",
+    "label_en": "Chikungunya virus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "child": {
+    "code": "D002675",
+    "concept_type": "population",
+    "label_en": "Child",
+    "ontology": "MeSH"
+  },
+  "children": {
+    "code": "D002675",
+    "concept_type": "population",
+    "label_en": "Child",
+    "ontology": "MeSH"
+  },
+  "children under 5": {
+    "code": "D002675",
+    "concept_type": "population",
+    "label_en": "Child",
+    "ontology": "MeSH"
+  },
+  "children under five": {
+    "code": "D002675",
+    "concept_type": "population",
+    "label_en": "Child",
+    "ontology": "MeSH"
+  },
+  "chirurgie": {
+    "code": "D013514",
+    "concept_type": "intervention",
+    "label_en": "Surgery",
+    "ontology": "MeSH"
+  },
+  "chloroquine": {
+    "code": "D002738",
+    "concept_type": "drug",
+    "label_en": "Chloroquine",
+    "ontology": "MeSH"
+  },
+  "cholera": {
+    "code": "D002771",
+    "concept_type": "disease",
+    "label_en": "Cholera",
+    "ontology": "MeSH"
+  },
+  "choléra": {
+    "code": "D002771",
+    "concept_type": "disease",
+    "label_en": "Cholera",
+    "ontology": "MeSH"
+  },
+  "cirurgia": {
+    "code": "D013514",
+    "concept_type": "intervention",
+    "label_en": "Surgery",
+    "ontology": "MeSH"
+  },
+  "coma": {
+    "code": "D003128",
+    "concept_type": "symptom",
+    "label_en": "Coma",
+    "ontology": "MeSH"
+  },
+  "consultation prénatale": {
+    "code": "D011295",
+    "concept_type": "intervention",
+    "label_en": "Prenatal Care",
+    "ontology": "MeSH"
+  },
+  "convulsions": {
+    "code": "D012640",
+    "concept_type": "symptom",
+    "label_en": "Seizures",
+    "ontology": "MeSH"
+  },
+  "coqueluche": {
+    "code": "D010998",
+    "concept_type": "disease",
+    "label_en": "Pertussis",
+    "ontology": "MeSH"
+  },
+  "coronavirus disease 2019": {
+    "code": "D000086382",
+    "concept_type": "disease",
+    "label_en": "COVID-19",
+    "ontology": "MeSH"
+  },
+  "cotrimoxazole": {
+    "code": "D014304",
+    "concept_type": "drug",
+    "label_en": "Trimethoprim-Sulfamethoxazole",
+    "ontology": "MeSH"
+  },
+  "cough": {
+    "code": "D003371",
+    "concept_type": "symptom",
+    "label_en": "Cough",
+    "ontology": "MeSH"
+  },
+  "covid": {
+    "code": "D000086382",
+    "concept_type": "disease",
+    "label_en": "COVID-19",
+    "ontology": "MeSH"
+  },
+  "covid-19": {
+    "code": "D000086382",
+    "concept_type": "disease",
+    "label_en": "COVID-19",
+    "ontology": "MeSH"
+  },
+  "covid19": {
+    "code": "D000086382",
+    "concept_type": "disease",
+    "label_en": "COVID-19",
+    "ontology": "MeSH"
+  },
+  "cpn": {
+    "code": "D011295",
+    "concept_type": "intervention",
+    "label_en": "Prenatal Care",
+    "ontology": "MeSH"
+  },
+  "crianca": {
+    "code": "D002675",
+    "concept_type": "population",
+    "label_en": "Child",
+    "ontology": "MeSH"
+  },
+  "crianças": {
+    "code": "D002675",
+    "concept_type": "population",
+    "label_en": "Child",
+    "ontology": "MeSH"
+  },
+  "crises convulsives": {
+    "code": "D012640",
+    "concept_type": "symptom",
+    "label_en": "Seizures",
+    "ontology": "MeSH"
+  },
+  "cryptococcal meningitis": {
+    "code": "D016515",
+    "concept_type": "disease",
+    "label_en": "Meningitis, Cryptococcal",
+    "ontology": "MeSH"
+  },
+  "cryptococcus neoformans": {
+    "code": "5207",
+    "concept_type": "pathogen",
+    "label_en": "Cryptococcus neoformans",
+    "ontology": "NCBI Taxonomy"
+  },
+  "cryptosporidiose": {
+    "code": "D003429",
+    "concept_type": "disease",
+    "label_en": "Cryptosporidiosis",
+    "ontology": "MeSH"
+  },
+  "cryptosporidiosis": {
+    "code": "D003429",
+    "concept_type": "disease",
+    "label_en": "Cryptosporidiosis",
+    "ontology": "MeSH"
+  },
+  "cryptosporidium": {
+    "code": "5806",
+    "concept_type": "pathogen",
+    "label_en": "Cryptosporidium",
+    "ontology": "NCBI Taxonomy"
+  },
+  "céftriaxone": {
+    "code": "D013952",
+    "concept_type": "drug",
+    "label_en": "Ceftriaxone",
+    "ontology": "MeSH"
+  },
+  "céphalée": {
+    "code": "D006261",
+    "concept_type": "symptom",
+    "label_en": "Headache",
+    "ontology": "MeSH"
+  },
+  "césarienne": {
+    "code": "D002585",
+    "concept_type": "intervention",
+    "label_en": "Cesarean Section",
+    "ontology": "MeSH"
+  },
+  "cólera": {
+    "code": "D002771",
+    "concept_type": "disease",
+    "label_en": "Cholera",
+    "ontology": "MeSH"
+  },
+  "dehydration": {
+    "code": "D003709",
+    "concept_type": "symptom",
+    "label_en": "Dehydration",
+    "ontology": "MeSH"
+  },
+  "dengue": {
+    "code": "D003715",
+    "concept_type": "disease",
+    "label_en": "Dengue",
+    "ontology": "MeSH"
+  },
+  "dengue classique": {
+    "code": "D003715",
+    "concept_type": "disease",
+    "label_en": "Dengue",
+    "ontology": "MeSH"
+  },
+  "dengue virus": {
+    "code": "12637",
+    "concept_type": "pathogen",
+    "label_en": "Dengue virus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "depression": {
+    "code": "D003863",
+    "concept_type": "disease",
+    "label_en": "Depression",
+    "ontology": "MeSH"
+  },
+  "depressão": {
+    "code": "D003863",
+    "concept_type": "disease",
+    "label_en": "Depression",
+    "ontology": "MeSH"
+  },
+  "desidratação": {
+    "code": "D003709",
+    "concept_type": "symptom",
+    "label_en": "Dehydration",
+    "ontology": "MeSH"
+  },
+  "desnutrição": {
+    "code": "D011507",
+    "concept_type": "disease",
+    "label_en": "Protein-Energy Malnutrition",
+    "ontology": "MeSH"
+  },
+  "diabetes": {
+    "code": "D003920",
+    "concept_type": "disease",
+    "label_en": "Diabetes Mellitus",
+    "ontology": "MeSH"
+  },
+  "diabetes mellitus": {
+    "code": "D003920",
+    "concept_type": "disease",
+    "label_en": "Diabetes Mellitus",
+    "ontology": "MeSH"
+  },
+  "diabète": {
+    "code": "D003920",
+    "concept_type": "disease",
+    "label_en": "Diabetes Mellitus",
+    "ontology": "MeSH"
+  },
+  "diarreia": {
+    "code": "D003967",
+    "concept_type": "symptom",
+    "label_en": "Diarrhea",
+    "ontology": "MeSH"
+  },
+  "diarrhea": {
+    "code": "D003967",
+    "concept_type": "symptom",
+    "label_en": "Diarrhea",
+    "ontology": "MeSH"
+  },
+  "diarrhée": {
+    "code": "D003967",
+    "concept_type": "symptom",
+    "label_en": "Diarrhea",
+    "ontology": "MeSH"
+  },
+  "diazepam": {
+    "code": "D003992",
+    "concept_type": "drug",
+    "label_en": "Diazepam",
+    "ontology": "MeSH"
+  },
+  "diazépam": {
+    "code": "D003992",
+    "concept_type": "drug",
+    "label_en": "Diazepam",
+    "ontology": "MeSH"
+  },
+  "douleur abdominale": {
+    "code": "D000005",
+    "concept_type": "symptom",
+    "label_en": "Abdominal Pain",
+    "ontology": "MeSH"
+  },
+  "doxiciclina": {
+    "code": "D004061",
+    "concept_type": "drug",
+    "label_en": "Doxycycline",
+    "ontology": "MeSH"
+  },
+  "doxycycline": {
+    "code": "D004061",
+    "concept_type": "drug",
+    "label_en": "Doxycycline",
+    "ontology": "MeSH"
+  },
+  "dracunculiasis": {
+    "code": "D004324",
+    "concept_type": "disease",
+    "label_en": "Dracunculiasis",
+    "ontology": "MeSH"
+  },
+  "dracunculose": {
+    "code": "D004324",
+    "concept_type": "disease",
+    "label_en": "Dracunculiasis",
+    "ontology": "MeSH"
+  },
+  "drépanocytose": {
+    "code": "D000755",
+    "concept_type": "disease",
+    "label_en": "Anemia, Sickle Cell",
+    "ontology": "MeSH"
+  },
+  "dyspnea": {
+    "code": "D004417",
+    "concept_type": "symptom",
+    "label_en": "Dyspnea",
+    "ontology": "MeSH"
+  },
+  "dyspnée": {
+    "code": "D004417",
+    "concept_type": "symptom",
+    "label_en": "Dyspnea",
+    "ontology": "MeSH"
+  },
+  "dépression": {
+    "code": "D003863",
+    "concept_type": "disease",
+    "label_en": "Depression",
+    "ontology": "MeSH"
+  },
+  "déshydratation": {
+    "code": "D003709",
+    "concept_type": "symptom",
+    "label_en": "Dehydration",
+    "ontology": "MeSH"
+  },
+  "e. coli": {
+    "code": "562",
+    "concept_type": "pathogen",
+    "label_en": "Escherichia coli",
+    "ontology": "NCBI Taxonomy"
+  },
+  "ebola": {
+    "code": "D019142",
+    "concept_type": "disease",
+    "label_en": "Ebola Virus Disease",
+    "ontology": "MeSH"
+  },
+  "ebola virus": {
+    "code": "186538",
+    "concept_type": "pathogen",
+    "label_en": "Zaire ebolavirus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "ebola virus disease": {
+    "code": "D019142",
+    "concept_type": "disease",
+    "label_en": "Ebola Virus Disease",
+    "ontology": "MeSH"
+  },
+  "eclampsia": {
+    "code": "D004489",
+    "concept_type": "disease",
+    "label_en": "Eclampsia",
+    "ontology": "MeSH"
+  },
+  "ecoli": {
+    "code": "562",
+    "concept_type": "pathogen",
+    "label_en": "Escherichia coli",
+    "ontology": "NCBI Taxonomy"
+  },
+  "edema": {
+    "code": "D004487",
+    "concept_type": "symptom",
+    "label_en": "Edema",
+    "ontology": "MeSH"
+  },
+  "efavirenz": {
+    "code": "D019757",
+    "concept_type": "drug",
+    "label_en": "Efavirenz",
+    "ontology": "MeSH"
+  },
+  "elderly": {
+    "code": "D000368",
+    "concept_type": "population",
+    "label_en": "Aged",
+    "ontology": "MeSH"
+  },
+  "enfant": {
+    "code": "D002675",
+    "concept_type": "population",
+    "label_en": "Child",
+    "ontology": "MeSH"
+  },
+  "enfants": {
+    "code": "D002675",
+    "concept_type": "population",
+    "label_en": "Child",
+    "ontology": "MeSH"
+  },
+  "enfants de moins de 5 ans": {
+    "code": "D002675",
+    "concept_type": "population",
+    "label_en": "Child",
+    "ontology": "MeSH"
+  },
+  "entamoeba histolytica": {
+    "code": "5759",
+    "concept_type": "pathogen",
+    "label_en": "Entamoeba histolytica",
+    "ontology": "NCBI Taxonomy"
+  },
+  "envenimation": {
+    "code": "D012883",
+    "concept_type": "disease",
+    "label_en": "Snake Bites",
+    "ontology": "MeSH"
+  },
+  "epilepsia": {
+    "code": "D004827",
+    "concept_type": "disease",
+    "label_en": "Epilepsy",
+    "ontology": "MeSH"
+  },
+  "epilepsy": {
+    "code": "D004827",
+    "concept_type": "disease",
+    "label_en": "Epilepsy",
+    "ontology": "MeSH"
+  },
+  "escherichia coli": {
+    "code": "562",
+    "concept_type": "pathogen",
+    "label_en": "Escherichia coli",
+    "ontology": "NCBI Taxonomy"
+  },
+  "essoufflement": {
+    "code": "D004417",
+    "concept_type": "symptom",
+    "label_en": "Dyspnea",
+    "ontology": "MeSH"
+  },
+  "ethambutol": {
+    "code": "D004994",
+    "concept_type": "drug",
+    "label_en": "Ethambutol",
+    "ontology": "MeSH"
+  },
+  "exantema": {
+    "code": "D005076",
+    "concept_type": "symptom",
+    "label_en": "Exanthema",
+    "ontology": "MeSH"
+  },
+  "falciparum malaria": {
+    "code": "D016778",
+    "concept_type": "disease",
+    "label_en": "Malaria, Falciparum",
+    "ontology": "MeSH"
+  },
+  "family planning": {
+    "code": "D005069",
+    "concept_type": "intervention",
+    "label_en": "Family Planning",
+    "ontology": "MeSH"
+  },
+  "fatigue": {
+    "code": "D005221",
+    "concept_type": "symptom",
+    "label_en": "Fatigue",
+    "ontology": "MeSH"
+  },
+  "febre": {
+    "code": "D005337",
+    "concept_type": "symptom",
+    "label_en": "Fever",
+    "ontology": "MeSH"
+  },
+  "febre amarela": {
+    "code": "D014987",
+    "concept_type": "disease",
+    "label_en": "Yellow Fever",
+    "ontology": "MeSH"
+  },
+  "femme enceinte": {
+    "code": "D011247",
+    "concept_type": "population",
+    "label_en": "Pregnant Women",
+    "ontology": "MeSH"
+  },
+  "femmes enceintes": {
+    "code": "D011247",
+    "concept_type": "population",
+    "label_en": "Pregnant Women",
+    "ontology": "MeSH"
+  },
+  "fer": {
+    "code": "D007501",
+    "concept_type": "drug",
+    "label_en": "Iron",
+    "ontology": "MeSH"
+  },
+  "fer oral": {
+    "code": "D007501",
+    "concept_type": "drug",
+    "label_en": "Iron",
+    "ontology": "MeSH"
+  },
+  "fever": {
+    "code": "D005337",
+    "concept_type": "symptom",
+    "label_en": "Fever",
+    "ontology": "MeSH"
+  },
+  "fievre hemorragique a virus ebola": {
+    "code": "D019142",
+    "concept_type": "disease",
+    "label_en": "Ebola Virus Disease",
+    "ontology": "MeSH"
+  },
+  "filariose lymphatique": {
+    "code": "D017124",
+    "concept_type": "disease",
+    "label_en": "Elephantiasis, Filarial",
+    "ontology": "MeSH"
+  },
+  "fièvre": {
+    "code": "D005337",
+    "concept_type": "symptom",
+    "label_en": "Fever",
+    "ontology": "MeSH"
+  },
+  "fièvre de la vallée du rift": {
+    "code": "D012301",
+    "concept_type": "disease",
+    "label_en": "Rift Valley Fever",
+    "ontology": "MeSH"
+  },
+  "fièvre de lassa": {
+    "code": "D007834",
+    "concept_type": "disease",
+    "label_en": "Lassa Fever",
+    "ontology": "MeSH"
+  },
+  "fièvre jaune": {
+    "code": "D014987",
+    "concept_type": "disease",
+    "label_en": "Yellow Fever",
+    "ontology": "MeSH"
+  },
+  "fièvre typhoïde": {
+    "code": "D014435",
+    "concept_type": "disease",
+    "label_en": "Typhoid Fever",
+    "ontology": "MeSH"
+  },
+  "fluconazole": {
+    "code": "D007888",
+    "concept_type": "drug",
+    "label_en": "Fluconazole",
+    "ontology": "MeSH"
+  },
+  "folic acid": {
+    "code": "D005492",
+    "concept_type": "drug",
+    "label_en": "Folic Acid",
+    "ontology": "MeSH"
+  },
+  "gentamicin": {
+    "code": "D005684",
+    "concept_type": "drug",
+    "label_en": "Gentamicins",
+    "ontology": "MeSH"
+  },
+  "gentamicine": {
+    "code": "D005684",
+    "concept_type": "drug",
+    "label_en": "Gentamicins",
+    "ontology": "MeSH"
+  },
+  "gestantes": {
+    "code": "D011247",
+    "concept_type": "population",
+    "label_en": "Pregnant Women",
+    "ontology": "MeSH"
+  },
+  "giardia intestinalis": {
+    "code": "5741",
+    "concept_type": "pathogen",
+    "label_en": "Giardia lamblia",
+    "ontology": "NCBI Taxonomy"
+  },
+  "giardia lamblia": {
+    "code": "5741",
+    "concept_type": "pathogen",
+    "label_en": "Giardia lamblia",
+    "ontology": "NCBI Taxonomy"
+  },
+  "giardiase": {
+    "code": "D005643",
+    "concept_type": "disease",
+    "label_en": "Giardiasis",
+    "ontology": "MeSH"
+  },
+  "giardiasis": {
+    "code": "D005643",
+    "concept_type": "disease",
+    "label_en": "Giardiasis",
+    "ontology": "MeSH"
+  },
+  "gripe": {
+    "code": "D007249",
+    "concept_type": "disease",
+    "label_en": "Influenza, Human",
+    "ontology": "MeSH"
+  },
+  "grippe": {
+    "code": "D007249",
+    "concept_type": "disease",
+    "label_en": "Influenza, Human",
+    "ontology": "MeSH"
+  },
+  "guinea worm": {
+    "code": "D004324",
+    "concept_type": "disease",
+    "label_en": "Dracunculiasis",
+    "ontology": "MeSH"
+  },
+  "hansen": {
+    "code": "D007918",
+    "concept_type": "disease",
+    "label_en": "Leprosy",
+    "ontology": "MeSH"
+  },
+  "headache": {
+    "code": "D006261",
+    "concept_type": "symptom",
+    "label_en": "Headache",
+    "ontology": "MeSH"
+  },
+  "health education": {
+    "code": "D006291",
+    "concept_type": "intervention",
+    "label_en": "Health Education",
+    "ontology": "MeSH"
+  },
+  "helminthiase": {
+    "code": "D006363",
+    "concept_type": "disease",
+    "label_en": "Helminthiasis",
+    "ontology": "MeSH"
+  },
+  "helminthiasis": {
+    "code": "D006363",
+    "concept_type": "disease",
+    "label_en": "Helminthiasis",
+    "ontology": "MeSH"
+  },
+  "heparin": {
+    "code": "D006493",
+    "concept_type": "drug",
+    "label_en": "Heparin",
+    "ontology": "MeSH"
+  },
+  "hepatite b": {
+    "code": "D019694",
+    "concept_type": "disease",
+    "label_en": "Hepatitis B",
+    "ontology": "MeSH"
+  },
+  "hepatite c": {
+    "code": "D019698",
+    "concept_type": "disease",
+    "label_en": "Hepatitis C",
+    "ontology": "MeSH"
+  },
+  "hepatitis b": {
+    "code": "D019694",
+    "concept_type": "disease",
+    "label_en": "Hepatitis B",
+    "ontology": "MeSH"
+  },
+  "hepatitis c": {
+    "code": "D019698",
+    "concept_type": "disease",
+    "label_en": "Hepatitis C",
+    "ontology": "MeSH"
+  },
+  "hipertensão": {
+    "code": "D006973",
+    "concept_type": "disease",
+    "label_en": "Hypertension",
+    "ontology": "MeSH"
+  },
+  "hiv": {
+    "code": "D006678",
+    "concept_type": "disease",
+    "label_en": "HIV Infections",
+    "ontology": "MeSH"
+  },
+  "hiv-1": {
+    "code": "11676",
+    "concept_type": "pathogen",
+    "label_en": "Human immunodeficiency virus 1",
+    "ontology": "NCBI Taxonomy"
+  },
+  "hiv-2": {
+    "code": "11709",
+    "concept_type": "pathogen",
+    "label_en": "Human immunodeficiency virus 2",
+    "ontology": "NCBI Taxonomy"
+  },
+  "hiv/aids": {
+    "code": "D006678",
+    "concept_type": "disease",
+    "label_en": "HIV Infections",
+    "ontology": "MeSH"
+  },
+  "hookworm": {
+    "code": "D006492",
+    "concept_type": "disease",
+    "label_en": "Hookworm Infections",
+    "ontology": "MeSH"
+  },
+  "hypertension": {
+    "code": "D006973",
+    "concept_type": "disease",
+    "label_en": "Hypertension",
+    "ontology": "MeSH"
+  },
+  "hypertension artérielle": {
+    "code": "D006973",
+    "concept_type": "disease",
+    "label_en": "Hypertension",
+    "ontology": "MeSH"
+  },
+  "hyperthermie": {
+    "code": "D005337",
+    "concept_type": "symptom",
+    "label_en": "Fever",
+    "ontology": "MeSH"
+  },
+  "héparine": {
+    "code": "D006493",
+    "concept_type": "drug",
+    "label_en": "Heparin",
+    "ontology": "MeSH"
+  },
+  "hépatite b": {
+    "code": "D019694",
+    "concept_type": "disease",
+    "label_en": "Hepatitis B",
+    "ontology": "MeSH"
+  },
+  "hépatite c": {
+    "code": "D019698",
+    "concept_type": "disease",
+    "label_en": "Hepatitis C",
+    "ontology": "MeSH"
+  },
+  "ibuprofen": {
+    "code": "D007052",
+    "concept_type": "drug",
+    "label_en": "Ibuprofen",
+    "ontology": "MeSH"
+  },
+  "ibuprofeno": {
+    "code": "D007052",
+    "concept_type": "drug",
+    "label_en": "Ibuprofen",
+    "ontology": "MeSH"
+  },
+  "ibuprofène": {
+    "code": "D007052",
+    "concept_type": "drug",
+    "label_en": "Ibuprofen",
+    "ontology": "MeSH"
+  },
+  "ictère": {
+    "code": "D007567",
+    "concept_type": "symptom",
+    "label_en": "Jaundice",
+    "ontology": "MeSH"
+  },
+  "idosos": {
+    "code": "D000368",
+    "concept_type": "population",
+    "label_en": "Aged",
+    "ontology": "MeSH"
+  },
+  "infant": {
+    "code": "D007223",
+    "concept_type": "population",
+    "label_en": "Infant",
+    "ontology": "MeSH"
+  },
+  "infants": {
+    "code": "D007223",
+    "concept_type": "population",
+    "label_en": "Infant",
+    "ontology": "MeSH"
+  },
+  "infection a virus zika": {
+    "code": "D019123",
+    "concept_type": "disease",
+    "label_en": "Zika Virus Infection",
+    "ontology": "MeSH"
+  },
+  "infection à vih": {
+    "code": "D006678",
+    "concept_type": "disease",
+    "label_en": "HIV Infections",
+    "ontology": "MeSH"
+  },
+  "infections respiratoires": {
+    "code": "D003141",
+    "concept_type": "disease",
+    "label_en": "Respiratory Tract Infections",
+    "ontology": "MeSH"
+  },
+  "influenza": {
+    "code": "D007249",
+    "concept_type": "disease",
+    "label_en": "Influenza, Human",
+    "ontology": "MeSH"
+  },
+  "injuries": {
+    "code": "D014947",
+    "concept_type": "disease",
+    "label_en": "Wounds and Injuries",
+    "ontology": "MeSH"
+  },
+  "insulin": {
+    "code": "D003923",
+    "concept_type": "drug",
+    "label_en": "Insulin",
+    "ontology": "MeSH"
+  },
+  "insulina": {
+    "code": "D003923",
+    "concept_type": "drug",
+    "label_en": "Insulin",
+    "ontology": "MeSH"
+  },
+  "insuline": {
+    "code": "D003923",
+    "concept_type": "drug",
+    "label_en": "Insulin",
+    "ontology": "MeSH"
+  },
+  "iron": {
+    "code": "D007501",
+    "concept_type": "drug",
+    "label_en": "Iron",
+    "ontology": "MeSH"
+  },
+  "isoniazid": {
+    "code": "D007542",
+    "concept_type": "drug",
+    "label_en": "Isoniazid",
+    "ontology": "MeSH"
+  },
+  "isoniazide": {
+    "code": "D007542",
+    "concept_type": "drug",
+    "label_en": "Isoniazid",
+    "ontology": "MeSH"
+  },
+  "ivermectin": {
+    "code": "D007436",
+    "concept_type": "drug",
+    "label_en": "Ivermectin",
+    "ontology": "MeSH"
+  },
+  "ivermectina": {
+    "code": "D007436",
+    "concept_type": "drug",
+    "label_en": "Ivermectin",
+    "ontology": "MeSH"
+  },
+  "ivermectine": {
+    "code": "D007436",
+    "concept_type": "drug",
+    "label_en": "Ivermectin",
+    "ontology": "MeSH"
+  },
+  "jaundice": {
+    "code": "D007567",
+    "concept_type": "symptom",
+    "label_en": "Jaundice",
+    "ontology": "MeSH"
+  },
+  "jaunisse": {
+    "code": "D007567",
+    "concept_type": "symptom",
+    "label_en": "Jaundice",
+    "ontology": "MeSH"
+  },
+  "kaposi": {
+    "code": "D007513",
+    "concept_type": "disease",
+    "label_en": "Sarcoma, Kaposi",
+    "ontology": "MeSH"
+  },
+  "klebsiella": {
+    "code": "570",
+    "concept_type": "pathogen",
+    "label_en": "Klebsiella",
+    "ontology": "NCBI Taxonomy"
+  },
+  "kwashiorkor": {
+    "code": "D007663",
+    "concept_type": "disease",
+    "label_en": "Kwashiorkor",
+    "ontology": "MeSH"
+  },
+  "lassa fever": {
+    "code": "D007834",
+    "concept_type": "disease",
+    "label_en": "Lassa Fever",
+    "ontology": "MeSH"
+  },
+  "leishmania": {
+    "code": "5658",
+    "concept_type": "pathogen",
+    "label_en": "Leishmania",
+    "ontology": "NCBI Taxonomy"
+  },
+  "leishmaniasis": {
+    "code": "D007896",
+    "concept_type": "disease",
+    "label_en": "Leishmaniasis",
+    "ontology": "MeSH"
+  },
+  "leishmaniose": {
+    "code": "D007896",
+    "concept_type": "disease",
+    "label_en": "Leishmaniasis",
+    "ontology": "MeSH"
+  },
+  "lepre": {
+    "code": "D007918",
+    "concept_type": "disease",
+    "label_en": "Leprosy",
+    "ontology": "MeSH"
+  },
+  "leprosy": {
+    "code": "D007918",
+    "concept_type": "disease",
+    "label_en": "Leprosy",
+    "ontology": "MeSH"
+  },
+  "lymphatic filariasis": {
+    "code": "D017124",
+    "concept_type": "disease",
+    "label_en": "Elephantiasis, Filarial",
+    "ontology": "MeSH"
+  },
+  "lèpre": {
+    "code": "D007918",
+    "concept_type": "disease",
+    "label_en": "Leprosy",
+    "ontology": "MeSH"
+  },
+  "magnesium sulfate": {
+    "code": "D008276",
+    "concept_type": "drug",
+    "label_en": "Magnesium Sulfate",
+    "ontology": "MeSH"
+  },
+  "mal de tête": {
+    "code": "D006261",
+    "concept_type": "symptom",
+    "label_en": "Headache",
+    "ontology": "MeSH"
+  },
+  "maladie du sommeil": {
+    "code": "D014353",
+    "concept_type": "disease",
+    "label_en": "Trypanosomiasis, African",
+    "ontology": "MeSH"
+  },
+  "maladie à virus ebola": {
+    "code": "D019142",
+    "concept_type": "disease",
+    "label_en": "Ebola Virus Disease",
+    "ontology": "MeSH"
+  },
+  "maladies cardiovasculaires": {
+    "code": "D002318",
+    "concept_type": "disease",
+    "label_en": "Cardiovascular Diseases",
+    "ontology": "MeSH"
+  },
+  "malaria": {
+    "code": "D016738",
+    "concept_type": "disease",
+    "label_en": "Malaria",
+    "ontology": "MeSH"
+  },
+  "malnutrition": {
+    "code": "D011507",
+    "concept_type": "disease",
+    "label_en": "Protein-Energy Malnutrition",
+    "ontology": "MeSH"
+  },
+  "malária": {
+    "code": "D016738",
+    "concept_type": "disease",
+    "label_en": "Malaria",
+    "ontology": "MeSH"
+  },
+  "marasme": {
+    "code": "D008331",
+    "concept_type": "disease",
+    "label_en": "Marasmus",
+    "ontology": "MeSH"
+  },
+  "marasmus": {
+    "code": "D008331",
+    "concept_type": "disease",
+    "label_en": "Marasmus",
+    "ontology": "MeSH"
+  },
+  "measles": {
+    "code": "D008457",
+    "concept_type": "disease",
+    "label_en": "Measles",
+    "ontology": "MeSH"
+  },
+  "measles virus": {
+    "code": "11234",
+    "concept_type": "pathogen",
+    "label_en": "Measles morbillivirus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "meningite": {
+    "code": "D008581",
+    "concept_type": "disease",
+    "label_en": "Meningitis",
+    "ontology": "MeSH"
+  },
+  "meningitis": {
+    "code": "D008581",
+    "concept_type": "disease",
+    "label_en": "Meningitis",
+    "ontology": "MeSH"
+  },
+  "meningococcal meningitis": {
+    "code": "D008585",
+    "concept_type": "disease",
+    "label_en": "Meningitis, Meningococcal",
+    "ontology": "MeSH"
+  },
+  "meningococcus": {
+    "code": "487",
+    "concept_type": "pathogen",
+    "label_en": "Neisseria meningitidis",
+    "ontology": "NCBI Taxonomy"
+  },
+  "metformin": {
+    "code": "D006942",
+    "concept_type": "drug",
+    "label_en": "Metformin",
+    "ontology": "MeSH"
+  },
+  "metformina": {
+    "code": "D006942",
+    "concept_type": "drug",
+    "label_en": "Metformin",
+    "ontology": "MeSH"
+  },
+  "metformine": {
+    "code": "D006942",
+    "concept_type": "drug",
+    "label_en": "Metformin",
+    "ontology": "MeSH"
+  },
+  "metronidazole": {
+    "code": "D008789",
+    "concept_type": "drug",
+    "label_en": "Metronidazole",
+    "ontology": "MeSH"
+  },
+  "monkeypox": {
+    "code": "D045828",
+    "concept_type": "disease",
+    "label_en": "Mpox",
+    "ontology": "MeSH"
+  },
+  "monkeypox virus": {
+    "code": "10244",
+    "concept_type": "pathogen",
+    "label_en": "Monkeypox virus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "morfina": {
+    "code": "D009020",
+    "concept_type": "drug",
+    "label_en": "Morphine",
+    "ontology": "MeSH"
+  },
+  "morphine": {
+    "code": "D009020",
+    "concept_type": "drug",
+    "label_en": "Morphine",
+    "ontology": "MeSH"
+  },
+  "morsure de serpent": {
+    "code": "D012883",
+    "concept_type": "disease",
+    "label_en": "Snake Bites",
+    "ontology": "MeSH"
+  },
+  "mpox": {
+    "code": "D045828",
+    "concept_type": "disease",
+    "label_en": "Mpox",
+    "ontology": "MeSH"
+  },
+  "mpxv": {
+    "code": "10244",
+    "concept_type": "pathogen",
+    "label_en": "Monkeypox virus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "mycobacterium tuberculosis": {
+    "code": "1773",
+    "concept_type": "pathogen",
+    "label_en": "Mycobacterium tuberculosis",
+    "ontology": "NCBI Taxonomy"
+  },
+  "mycobacterium ulcerans infection": {
+    "code": "D002007",
+    "concept_type": "disease",
+    "label_en": "Buruli Ulcer",
+    "ontology": "MeSH"
+  },
+  "méningite": {
+    "code": "D008581",
+    "concept_type": "disease",
+    "label_en": "Meningitis",
+    "ontology": "MeSH"
+  },
+  "méningite cryptococcique": {
+    "code": "D016515",
+    "concept_type": "disease",
+    "label_en": "Meningitis, Cryptococcal",
+    "ontology": "MeSH"
+  },
+  "méningite cérébrospinale": {
+    "code": "D008585",
+    "concept_type": "disease",
+    "label_en": "Meningitis, Meningococcal",
+    "ontology": "MeSH"
+  },
+  "méningite à méningocoque": {
+    "code": "D008585",
+    "concept_type": "disease",
+    "label_en": "Meningitis, Meningococcal",
+    "ontology": "MeSH"
+  },
+  "méningocoque": {
+    "code": "487",
+    "concept_type": "pathogen",
+    "label_en": "Neisseria meningitidis",
+    "ontology": "NCBI Taxonomy"
+  },
+  "métronidazole": {
+    "code": "D008789",
+    "concept_type": "drug",
+    "label_en": "Metronidazole",
+    "ontology": "MeSH"
+  },
+  "neisseria meningitidis": {
+    "code": "487",
+    "concept_type": "pathogen",
+    "label_en": "Neisseria meningitidis",
+    "ontology": "NCBI Taxonomy"
+  },
+  "neonatal": {
+    "code": "D007231",
+    "concept_type": "population",
+    "label_en": "Infant, Newborn",
+    "ontology": "MeSH"
+  },
+  "neonate": {
+    "code": "D007231",
+    "concept_type": "population",
+    "label_en": "Infant, Newborn",
+    "ontology": "MeSH"
+  },
+  "neuropaludisme": {
+    "code": "D016766",
+    "concept_type": "disease",
+    "label_en": "Malaria, Cerebral",
+    "ontology": "MeSH"
+  },
+  "nevirapine": {
+    "code": "D018925",
+    "concept_type": "drug",
+    "label_en": "Nevirapine",
+    "ontology": "MeSH"
+  },
+  "newborn": {
+    "code": "D007231",
+    "concept_type": "population",
+    "label_en": "Infant, Newborn",
+    "ontology": "MeSH"
+  },
+  "nourrisson": {
+    "code": "D007223",
+    "concept_type": "population",
+    "label_en": "Infant",
+    "ontology": "MeSH"
+  },
+  "nourrissons": {
+    "code": "D007223",
+    "concept_type": "population",
+    "label_en": "Infant",
+    "ontology": "MeSH"
+  },
+  "nouveau-né": {
+    "code": "D007231",
+    "concept_type": "population",
+    "label_en": "Infant, Newborn",
+    "ontology": "MeSH"
+  },
+  "nouveau-nés": {
+    "code": "D007231",
+    "concept_type": "population",
+    "label_en": "Infant, Newborn",
+    "ontology": "MeSH"
+  },
+  "névirapine": {
+    "code": "D018925",
+    "concept_type": "drug",
+    "label_en": "Nevirapine",
+    "ontology": "MeSH"
+  },
+  "ocytocine": {
+    "code": "D010136",
+    "concept_type": "drug",
+    "label_en": "Oxytocin",
+    "ontology": "MeSH"
+  },
+  "onchocerca volvulus": {
+    "code": "6282",
+    "concept_type": "pathogen",
+    "label_en": "Onchocerca volvulus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "onchocerciasis": {
+    "code": "D009855",
+    "concept_type": "disease",
+    "label_en": "Onchocerciasis",
+    "ontology": "MeSH"
+  },
+  "onchocercose": {
+    "code": "D009855",
+    "concept_type": "disease",
+    "label_en": "Onchocerciasis",
+    "ontology": "MeSH"
+  },
+  "oral rehydration therapy": {
+    "code": "D005401",
+    "concept_type": "intervention",
+    "label_en": "Oral Rehydration Therapy",
+    "ontology": "MeSH"
+  },
+  "oxitocina": {
+    "code": "D010136",
+    "concept_type": "drug",
+    "label_en": "Oxytocin",
+    "ontology": "MeSH"
+  },
+  "oxytocin": {
+    "code": "D010136",
+    "concept_type": "drug",
+    "label_en": "Oxytocin",
+    "ontology": "MeSH"
+  },
+  "p. falciparum": {
+    "code": "5833",
+    "concept_type": "pathogen",
+    "label_en": "Plasmodium falciparum",
+    "ontology": "NCBI Taxonomy"
+  },
+  "p. vivax": {
+    "code": "5855",
+    "concept_type": "pathogen",
+    "label_en": "Plasmodium vivax",
+    "ontology": "NCBI Taxonomy"
+  },
+  "paludisme": {
+    "code": "D016738",
+    "concept_type": "disease",
+    "label_en": "Malaria",
+    "ontology": "MeSH"
+  },
+  "paludisme cérébral": {
+    "code": "D016766",
+    "concept_type": "disease",
+    "label_en": "Malaria, Cerebral",
+    "ontology": "MeSH"
+  },
+  "paludisme simple": {
+    "code": "D016738",
+    "concept_type": "disease",
+    "label_en": "Malaria",
+    "ontology": "MeSH"
+  },
+  "paludisme à plasmodium falciparum": {
+    "code": "D016778",
+    "concept_type": "disease",
+    "label_en": "Malaria, Falciparum",
+    "ontology": "MeSH"
+  },
+  "paracetamol": {
+    "code": "D000082",
+    "concept_type": "drug",
+    "label_en": "Acetaminophen",
+    "ontology": "MeSH"
+  },
+  "paracétamol": {
+    "code": "D000082",
+    "concept_type": "drug",
+    "label_en": "Acetaminophen",
+    "ontology": "MeSH"
+  },
+  "penicilina": {
+    "code": "D010406",
+    "concept_type": "drug",
+    "label_en": "Penicillins",
+    "ontology": "MeSH"
+  },
+  "penicillin": {
+    "code": "D010406",
+    "concept_type": "drug",
+    "label_en": "Penicillins",
+    "ontology": "MeSH"
+  },
+  "personne âgée": {
+    "code": "D000368",
+    "concept_type": "population",
+    "label_en": "Aged",
+    "ontology": "MeSH"
+  },
+  "personnes âgées": {
+    "code": "D000368",
+    "concept_type": "population",
+    "label_en": "Aged",
+    "ontology": "MeSH"
+  },
+  "perte de poids": {
+    "code": "D015431",
+    "concept_type": "symptom",
+    "label_en": "Weight Loss",
+    "ontology": "MeSH"
+  },
+  "pertussis": {
+    "code": "D010998",
+    "concept_type": "disease",
+    "label_en": "Pertussis",
+    "ontology": "MeSH"
+  },
+  "peste": {
+    "code": "D010930",
+    "concept_type": "disease",
+    "label_en": "Plague",
+    "ontology": "MeSH"
+  },
+  "pian": {
+    "code": "D015004",
+    "concept_type": "disease",
+    "label_en": "Yaws",
+    "ontology": "MeSH"
+  },
+  "plague": {
+    "code": "D010930",
+    "concept_type": "disease",
+    "label_en": "Plague",
+    "ontology": "MeSH"
+  },
+  "planejamento familiar": {
+    "code": "D005069",
+    "concept_type": "intervention",
+    "label_en": "Family Planning",
+    "ontology": "MeSH"
+  },
+  "planification familiale": {
+    "code": "D005069",
+    "concept_type": "intervention",
+    "label_en": "Family Planning",
+    "ontology": "MeSH"
+  },
+  "plasmodium falciparum": {
+    "code": "5833",
+    "concept_type": "pathogen",
+    "label_en": "Plasmodium falciparum",
+    "ontology": "NCBI Taxonomy"
+  },
+  "plasmodium malariae": {
+    "code": "5857",
+    "concept_type": "pathogen",
+    "label_en": "Plasmodium malariae",
+    "ontology": "NCBI Taxonomy"
+  },
+  "plasmodium ovale": {
+    "code": "5859",
+    "concept_type": "pathogen",
+    "label_en": "Plasmodium ovale",
+    "ontology": "NCBI Taxonomy"
+  },
+  "plasmodium vivax": {
+    "code": "5855",
+    "concept_type": "pathogen",
+    "label_en": "Plasmodium vivax",
+    "ontology": "NCBI Taxonomy"
+  },
+  "pneumococcus": {
+    "code": "1313",
+    "concept_type": "pathogen",
+    "label_en": "Streptococcus pneumoniae",
+    "ontology": "NCBI Taxonomy"
+  },
+  "pneumocoque": {
+    "code": "1313",
+    "concept_type": "pathogen",
+    "label_en": "Streptococcus pneumoniae",
+    "ontology": "NCBI Taxonomy"
+  },
+  "pneumocystis carinii": {
+    "code": "4754",
+    "concept_type": "pathogen",
+    "label_en": "Pneumocystis jirovecii",
+    "ontology": "NCBI Taxonomy"
+  },
+  "pneumocystis jirovecii": {
+    "code": "4754",
+    "concept_type": "pathogen",
+    "label_en": "Pneumocystis jirovecii",
+    "ontology": "NCBI Taxonomy"
+  },
+  "pneumonia": {
+    "code": "D011014",
+    "concept_type": "disease",
+    "label_en": "Pneumonia",
+    "ontology": "MeSH"
+  },
+  "pneumonie": {
+    "code": "D011014",
+    "concept_type": "disease",
+    "label_en": "Pneumonia",
+    "ontology": "MeSH"
+  },
+  "polio": {
+    "code": "D011051",
+    "concept_type": "disease",
+    "label_en": "Poliomyelitis",
+    "ontology": "MeSH"
+  },
+  "poliomyelitis": {
+    "code": "D011051",
+    "concept_type": "disease",
+    "label_en": "Poliomyelitis",
+    "ontology": "MeSH"
+  },
+  "poliomyélite": {
+    "code": "D011051",
+    "concept_type": "disease",
+    "label_en": "Poliomyelitis",
+    "ontology": "MeSH"
+  },
+  "praziquantel": {
+    "code": "D011401",
+    "concept_type": "drug",
+    "label_en": "Praziquantel",
+    "ontology": "MeSH"
+  },
+  "preeclampsia": {
+    "code": "D011225",
+    "concept_type": "disease",
+    "label_en": "Pre-Eclampsia",
+    "ontology": "MeSH"
+  },
+  "pregnant woman": {
+    "code": "D011247",
+    "concept_type": "population",
+    "label_en": "Pregnant Women",
+    "ontology": "MeSH"
+  },
+  "pregnant women": {
+    "code": "D011247",
+    "concept_type": "population",
+    "label_en": "Pregnant Women",
+    "ontology": "MeSH"
+  },
+  "prenatal care": {
+    "code": "D011295",
+    "concept_type": "intervention",
+    "label_en": "Prenatal Care",
+    "ontology": "MeSH"
+  },
+  "protein-energy malnutrition": {
+    "code": "D011507",
+    "concept_type": "disease",
+    "label_en": "Protein-Energy Malnutrition",
+    "ontology": "MeSH"
+  },
+  "prééclampsie": {
+    "code": "D011225",
+    "concept_type": "disease",
+    "label_en": "Pre-Eclampsia",
+    "ontology": "MeSH"
+  },
+  "pseudomonas aeruginosa": {
+    "code": "287",
+    "concept_type": "pathogen",
+    "label_en": "Pseudomonas aeruginosa",
+    "ontology": "NCBI Taxonomy"
+  },
+  "pulmonary tuberculosis": {
+    "code": "D014397",
+    "concept_type": "disease",
+    "label_en": "Tuberculosis, Pulmonary",
+    "ontology": "MeSH"
+  },
+  "pyrazinamide": {
+    "code": "D011739",
+    "concept_type": "drug",
+    "label_en": "Pyrazinamide",
+    "ontology": "MeSH"
+  },
+  "pyrimethamine": {
+    "code": "D011741",
+    "concept_type": "drug",
+    "label_en": "Pyrimethamine",
+    "ontology": "MeSH"
+  },
+  "pyriméthamine": {
+    "code": "D011741",
+    "concept_type": "drug",
+    "label_en": "Pyrimethamine",
+    "ontology": "MeSH"
+  },
+  "pénicilline": {
+    "code": "D010406",
+    "concept_type": "drug",
+    "label_en": "Penicillins",
+    "ontology": "MeSH"
+  },
+  "quinina": {
+    "code": "D011766",
+    "concept_type": "drug",
+    "label_en": "Quinine",
+    "ontology": "MeSH"
+  },
+  "quinine": {
+    "code": "D011766",
+    "concept_type": "drug",
+    "label_en": "Quinine",
+    "ontology": "MeSH"
+  },
+  "rabies": {
+    "code": "D011835",
+    "concept_type": "disease",
+    "label_en": "Rabies",
+    "ontology": "MeSH"
+  },
+  "rabies virus": {
+    "code": "11292",
+    "concept_type": "pathogen",
+    "label_en": "Rabies lyssavirus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "rachitisme": {
+    "code": "D012279",
+    "concept_type": "disease",
+    "label_en": "Rickets",
+    "ontology": "MeSH"
+  },
+  "rage": {
+    "code": "D011835",
+    "concept_type": "disease",
+    "label_en": "Rabies",
+    "ontology": "MeSH"
+  },
+  "rash": {
+    "code": "D005076",
+    "concept_type": "symptom",
+    "label_en": "Exanthema",
+    "ontology": "MeSH"
+  },
+  "respiratory infections": {
+    "code": "D003141",
+    "concept_type": "disease",
+    "label_en": "Respiratory Tract Infections",
+    "ontology": "MeSH"
+  },
+  "rickets": {
+    "code": "D012279",
+    "concept_type": "disease",
+    "label_en": "Rickets",
+    "ontology": "MeSH"
+  },
+  "rifampicin": {
+    "code": "D012306",
+    "concept_type": "drug",
+    "label_en": "Rifampin",
+    "ontology": "MeSH"
+  },
+  "rifampicine": {
+    "code": "D012306",
+    "concept_type": "drug",
+    "label_en": "Rifampin",
+    "ontology": "MeSH"
+  },
+  "rifampin": {
+    "code": "D012306",
+    "concept_type": "drug",
+    "label_en": "Rifampin",
+    "ontology": "MeSH"
+  },
+  "rift valley fever": {
+    "code": "D012301",
+    "concept_type": "disease",
+    "label_en": "Rift Valley Fever",
+    "ontology": "MeSH"
+  },
+  "river blindness": {
+    "code": "D009855",
+    "concept_type": "disease",
+    "label_en": "Onchocerciasis",
+    "ontology": "MeSH"
+  },
+  "rotavirus": {
+    "code": "10912",
+    "concept_type": "pathogen",
+    "label_en": "Rotavirus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "rougeole": {
+    "code": "D008457",
+    "concept_type": "disease",
+    "label_en": "Measles",
+    "ontology": "MeSH"
+  },
+  "réhydratation orale": {
+    "code": "D005401",
+    "concept_type": "intervention",
+    "label_en": "Oral Rehydration Therapy",
+    "ontology": "MeSH"
+  },
+  "salmonella enterica typhi": {
+    "code": "90370",
+    "concept_type": "pathogen",
+    "label_en": "Salmonella enterica serovar Typhi",
+    "ontology": "NCBI Taxonomy"
+  },
+  "salmonella typhi": {
+    "code": "90370",
+    "concept_type": "pathogen",
+    "label_en": "Salmonella enterica serovar Typhi",
+    "ontology": "NCBI Taxonomy"
+  },
+  "sarampo": {
+    "code": "D008457",
+    "concept_type": "disease",
+    "label_en": "Measles",
+    "ontology": "MeSH"
+  },
+  "sarcome de kaposi": {
+    "code": "D007513",
+    "concept_type": "disease",
+    "label_en": "Sarcoma, Kaposi",
+    "ontology": "MeSH"
+  },
+  "sars-cov-2": {
+    "code": "2697049",
+    "concept_type": "pathogen",
+    "label_en": "SARS-CoV-2",
+    "ontology": "NCBI Taxonomy"
+  },
+  "sarscov2": {
+    "code": "2697049",
+    "concept_type": "pathogen",
+    "label_en": "SARS-CoV-2",
+    "ontology": "NCBI Taxonomy"
+  },
+  "schistosoma": {
+    "code": "6181",
+    "concept_type": "pathogen",
+    "label_en": "Schistosoma",
+    "ontology": "NCBI Taxonomy"
+  },
+  "schistosoma mansoni": {
+    "code": "6183",
+    "concept_type": "pathogen",
+    "label_en": "Schistosoma mansoni",
+    "ontology": "NCBI Taxonomy"
+  },
+  "schistosomiase": {
+    "code": "D012552",
+    "concept_type": "disease",
+    "label_en": "Schistosomiasis",
+    "ontology": "MeSH"
+  },
+  "schistosomiasis": {
+    "code": "D012552",
+    "concept_type": "disease",
+    "label_en": "Schistosomiasis",
+    "ontology": "MeSH"
+  },
+  "seizures": {
+    "code": "D012640",
+    "concept_type": "symptom",
+    "label_en": "Seizures",
+    "ontology": "MeSH"
+  },
+  "sepsis": {
+    "code": "D018805",
+    "concept_type": "disease",
+    "label_en": "Sepsis",
+    "ontology": "MeSH"
+  },
+  "septicemia": {
+    "code": "D018805",
+    "concept_type": "disease",
+    "label_en": "Sepsis",
+    "ontology": "MeSH"
+  },
+  "septicémie": {
+    "code": "D018805",
+    "concept_type": "disease",
+    "label_en": "Sepsis",
+    "ontology": "MeSH"
+  },
+  "sickle cell anemia": {
+    "code": "D000755",
+    "concept_type": "disease",
+    "label_en": "Anemia, Sickle Cell",
+    "ontology": "MeSH"
+  },
+  "sida": {
+    "code": "D006678",
+    "concept_type": "disease",
+    "label_en": "HIV Infections",
+    "ontology": "MeSH"
+  },
+  "sleeping sickness": {
+    "code": "D014353",
+    "concept_type": "disease",
+    "label_en": "Trypanosomiasis, African",
+    "ontology": "MeSH"
+  },
+  "snake bite": {
+    "code": "D012883",
+    "concept_type": "disease",
+    "label_en": "Snake Bites",
+    "ontology": "MeSH"
+  },
+  "snakebite": {
+    "code": "D012883",
+    "concept_type": "disease",
+    "label_en": "Snake Bites",
+    "ontology": "MeSH"
+  },
+  "soins prénatals": {
+    "code": "D011295",
+    "concept_type": "intervention",
+    "label_en": "Prenatal Care",
+    "ontology": "MeSH"
+  },
+  "soro ort": {
+    "code": "D005401",
+    "concept_type": "intervention",
+    "label_en": "Oral Rehydration Therapy",
+    "ontology": "MeSH"
+  },
+  "sro": {
+    "code": "D005401",
+    "concept_type": "intervention",
+    "label_en": "Oral Rehydration Therapy",
+    "ontology": "MeSH"
+  },
+  "staph aureus": {
+    "code": "1280",
+    "concept_type": "pathogen",
+    "label_en": "Staphylococcus aureus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "staphylococcus aureus": {
+    "code": "1280",
+    "concept_type": "pathogen",
+    "label_en": "Staphylococcus aureus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "streptococcus pneumoniae": {
+    "code": "1313",
+    "concept_type": "pathogen",
+    "label_en": "Streptococcus pneumoniae",
+    "ontology": "NCBI Taxonomy"
+  },
+  "stroke": {
+    "code": "D020521",
+    "concept_type": "disease",
+    "label_en": "Stroke",
+    "ontology": "MeSH"
+  },
+  "strongyloidiasis": {
+    "code": "D013474",
+    "concept_type": "disease",
+    "label_en": "Strongyloidiasis",
+    "ontology": "MeSH"
+  },
+  "strongyloïdose": {
+    "code": "D013474",
+    "concept_type": "disease",
+    "label_en": "Strongyloidiasis",
+    "ontology": "MeSH"
+  },
+  "sulfadoxine": {
+    "code": "D013494",
+    "concept_type": "drug",
+    "label_en": "Sulfadoxine",
+    "ontology": "MeSH"
+  },
+  "sulfate de magnésium": {
+    "code": "D008276",
+    "concept_type": "drug",
+    "label_en": "Magnesium Sulfate",
+    "ontology": "MeSH"
+  },
+  "surgery": {
+    "code": "D013514",
+    "concept_type": "intervention",
+    "label_en": "Surgery",
+    "ontology": "MeSH"
+  },
+  "tar": {
+    "code": "D017059",
+    "concept_type": "intervention",
+    "label_en": "Antiretroviral Therapy, Highly Active",
+    "ontology": "MeSH"
+  },
+  "tb": {
+    "code": "D014376",
+    "concept_type": "disease",
+    "label_en": "Tuberculosis",
+    "ontology": "MeSH"
+  },
+  "tdf": {
+    "code": "D000068877",
+    "concept_type": "drug",
+    "label_en": "Tenofovir",
+    "ontology": "MeSH"
+  },
+  "tenofovir": {
+    "code": "D000068877",
+    "concept_type": "drug",
+    "label_en": "Tenofovir",
+    "ontology": "MeSH"
+  },
+  "tetanos": {
+    "code": "D013742",
+    "concept_type": "disease",
+    "label_en": "Tetanus",
+    "ontology": "MeSH"
+  },
+  "tetanus": {
+    "code": "D013742",
+    "concept_type": "disease",
+    "label_en": "Tetanus",
+    "ontology": "MeSH"
+  },
+  "tosse": {
+    "code": "D003371",
+    "concept_type": "symptom",
+    "label_en": "Cough",
+    "ontology": "MeSH"
+  },
+  "toux": {
+    "code": "D003371",
+    "concept_type": "symptom",
+    "label_en": "Cough",
+    "ontology": "MeSH"
+  },
+  "toxoplasmose": {
+    "code": "D014123",
+    "concept_type": "disease",
+    "label_en": "Toxoplasmosis",
+    "ontology": "MeSH"
+  },
+  "toxoplasmosis": {
+    "code": "D014123",
+    "concept_type": "disease",
+    "label_en": "Toxoplasmosis",
+    "ontology": "MeSH"
+  },
+  "trachoma": {
+    "code": "D014145",
+    "concept_type": "disease",
+    "label_en": "Trachoma",
+    "ontology": "MeSH"
+  },
+  "trachome": {
+    "code": "D014145",
+    "concept_type": "disease",
+    "label_en": "Trachoma",
+    "ontology": "MeSH"
+  },
+  "traitement antirétroviral": {
+    "code": "D017059",
+    "concept_type": "intervention",
+    "label_en": "Antiretroviral Therapy, Highly Active",
+    "ontology": "MeSH"
+  },
+  "transfusion sanguine": {
+    "code": "D001778",
+    "concept_type": "intervention",
+    "label_en": "Blood Transfusion",
+    "ontology": "MeSH"
+  },
+  "trauma": {
+    "code": "D014947",
+    "concept_type": "disease",
+    "label_en": "Wounds and Injuries",
+    "ontology": "MeSH"
+  },
+  "traumatologie": {
+    "code": "D014947",
+    "concept_type": "disease",
+    "label_en": "Wounds and Injuries",
+    "ontology": "MeSH"
+  },
+  "trichuriase": {
+    "code": "D014298",
+    "concept_type": "disease",
+    "label_en": "Trichuriasis",
+    "ontology": "MeSH"
+  },
+  "trichuriasis": {
+    "code": "D014298",
+    "concept_type": "disease",
+    "label_en": "Trichuriasis",
+    "ontology": "MeSH"
+  },
+  "trimethoprim-sulfamethoxazole": {
+    "code": "D014304",
+    "concept_type": "drug",
+    "label_en": "Trimethoprim-Sulfamethoxazole",
+    "ontology": "MeSH"
+  },
+  "trypanosoma brucei": {
+    "code": "5691",
+    "concept_type": "pathogen",
+    "label_en": "Trypanosoma brucei",
+    "ontology": "NCBI Taxonomy"
+  },
+  "trypanosomiase africaine": {
+    "code": "D014353",
+    "concept_type": "disease",
+    "label_en": "Trypanosomiasis, African",
+    "ontology": "MeSH"
+  },
+  "tuberculose": {
+    "code": "D014376",
+    "concept_type": "disease",
+    "label_en": "Tuberculosis",
+    "ontology": "MeSH"
+  },
+  "tuberculose pulmonaire": {
+    "code": "D014376",
+    "concept_type": "disease",
+    "label_en": "Tuberculosis",
+    "ontology": "MeSH"
+  },
+  "typhoid fever": {
+    "code": "D014435",
+    "concept_type": "disease",
+    "label_en": "Typhoid Fever",
+    "ontology": "MeSH"
+  },
+  "typhoïde": {
+    "code": "D014435",
+    "concept_type": "disease",
+    "label_en": "Typhoid Fever",
+    "ontology": "MeSH"
+  },
+  "ténofovir": {
+    "code": "D000068877",
+    "concept_type": "drug",
+    "label_en": "Tenofovir",
+    "ontology": "MeSH"
+  },
+  "tétanos": {
+    "code": "D013742",
+    "concept_type": "disease",
+    "label_en": "Tetanus",
+    "ontology": "MeSH"
+  },
+  "ulcère de buruli": {
+    "code": "D002007",
+    "concept_type": "disease",
+    "label_en": "Buruli Ulcer",
+    "ontology": "MeSH"
+  },
+  "under-fives": {
+    "code": "D002675",
+    "concept_type": "population",
+    "label_en": "Child",
+    "ontology": "MeSH"
+  },
+  "vaccin": {
+    "code": "D014611",
+    "concept_type": "intervention",
+    "label_en": "Vaccination",
+    "ontology": "MeSH"
+  },
+  "vaccination": {
+    "code": "D014611",
+    "concept_type": "intervention",
+    "label_en": "Vaccination",
+    "ontology": "MeSH"
+  },
+  "vacinacao": {
+    "code": "D014611",
+    "concept_type": "intervention",
+    "label_en": "Vaccination",
+    "ontology": "MeSH"
+  },
+  "variole du singe": {
+    "code": "D045828",
+    "concept_type": "disease",
+    "label_en": "Mpox",
+    "ontology": "MeSH"
+  },
+  "ver de guinée": {
+    "code": "D004324",
+    "concept_type": "disease",
+    "label_en": "Dracunculiasis",
+    "ontology": "MeSH"
+  },
+  "vers intestinaux": {
+    "code": "D006363",
+    "concept_type": "disease",
+    "label_en": "Helminthiasis",
+    "ontology": "MeSH"
+  },
+  "vibrio cholerae": {
+    "code": "666",
+    "concept_type": "pathogen",
+    "label_en": "Vibrio cholerae",
+    "ontology": "NCBI Taxonomy"
+  },
+  "vih": {
+    "code": "D006678",
+    "concept_type": "disease",
+    "label_en": "HIV Infections",
+    "ontology": "MeSH"
+  },
+  "vih-1": {
+    "code": "11676",
+    "concept_type": "pathogen",
+    "label_en": "Human immunodeficiency virus 1",
+    "ontology": "NCBI Taxonomy"
+  },
+  "vih-2": {
+    "code": "11709",
+    "concept_type": "pathogen",
+    "label_en": "Human immunodeficiency virus 2",
+    "ontology": "NCBI Taxonomy"
+  },
+  "virus chikungunya": {
+    "code": "37124",
+    "concept_type": "pathogen",
+    "label_en": "Chikungunya virus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "virus de la dengue": {
+    "code": "12637",
+    "concept_type": "pathogen",
+    "label_en": "Dengue virus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "virus de la fièvre jaune": {
+    "code": "11089",
+    "concept_type": "pathogen",
+    "label_en": "Yellow fever virus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "virus de la rage": {
+    "code": "11292",
+    "concept_type": "pathogen",
+    "label_en": "Rabies lyssavirus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "virus de la rougeole": {
+    "code": "11234",
+    "concept_type": "pathogen",
+    "label_en": "Measles morbillivirus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "virus de la variole du singe": {
+    "code": "10244",
+    "concept_type": "pathogen",
+    "label_en": "Monkeypox virus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "virus ebola": {
+    "code": "186538",
+    "concept_type": "pathogen",
+    "label_en": "Zaire ebolavirus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "virus zika": {
+    "code": "64320",
+    "concept_type": "pathogen",
+    "label_en": "Zika virus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "vitamin a": {
+    "code": "D014801",
+    "concept_type": "drug",
+    "label_en": "Vitamin A",
+    "ontology": "MeSH"
+  },
+  "vitamin d": {
+    "code": "D014807",
+    "concept_type": "drug",
+    "label_en": "Vitamin D",
+    "ontology": "MeSH"
+  },
+  "vitamina a": {
+    "code": "D014801",
+    "concept_type": "drug",
+    "label_en": "Vitamin A",
+    "ontology": "MeSH"
+  },
+  "vitamine a": {
+    "code": "D014801",
+    "concept_type": "drug",
+    "label_en": "Vitamin A",
+    "ontology": "MeSH"
+  },
+  "vitamine d": {
+    "code": "D014807",
+    "concept_type": "drug",
+    "label_en": "Vitamin D",
+    "ontology": "MeSH"
+  },
+  "vomissements": {
+    "code": "D014839",
+    "concept_type": "symptom",
+    "label_en": "Vomiting",
+    "ontology": "MeSH"
+  },
+  "vomiting": {
+    "code": "D014839",
+    "concept_type": "symptom",
+    "label_en": "Vomiting",
+    "ontology": "MeSH"
+  },
+  "vomitos": {
+    "code": "D014839",
+    "concept_type": "symptom",
+    "label_en": "Vomiting",
+    "ontology": "MeSH"
+  },
+  "weight loss": {
+    "code": "D015431",
+    "concept_type": "symptom",
+    "label_en": "Weight Loss",
+    "ontology": "MeSH"
+  },
+  "whooping cough": {
+    "code": "D010998",
+    "concept_type": "disease",
+    "label_en": "Pertussis",
+    "ontology": "MeSH"
+  },
+  "wuchereria bancrofti": {
+    "code": "6293",
+    "concept_type": "pathogen",
+    "label_en": "Wuchereria bancrofti",
+    "ontology": "NCBI Taxonomy"
+  },
+  "yaws": {
+    "code": "D015004",
+    "concept_type": "disease",
+    "label_en": "Yaws",
+    "ontology": "MeSH"
+  },
+  "yellow fever": {
+    "code": "D014987",
+    "concept_type": "disease",
+    "label_en": "Yellow Fever",
+    "ontology": "MeSH"
+  },
+  "yellow fever virus": {
+    "code": "11089",
+    "concept_type": "pathogen",
+    "label_en": "Yellow fever virus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "yersinia pestis": {
+    "code": "632",
+    "concept_type": "pathogen",
+    "label_en": "Yersinia pestis",
+    "ontology": "NCBI Taxonomy"
+  },
+  "zaire ebolavirus": {
+    "code": "186538",
+    "concept_type": "pathogen",
+    "label_en": "Zaire ebolavirus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "zidovudine": {
+    "code": "D015259",
+    "concept_type": "drug",
+    "label_en": "Zidovudine",
+    "ontology": "MeSH"
+  },
+  "zika": {
+    "code": "D019123",
+    "concept_type": "disease",
+    "label_en": "Zika Virus Infection",
+    "ontology": "MeSH"
+  },
+  "zika virus": {
+    "code": "64320",
+    "concept_type": "pathogen",
+    "label_en": "Zika virus",
+    "ontology": "NCBI Taxonomy"
+  },
+  "zika virus infection": {
+    "code": "D019123",
+    "concept_type": "disease",
+    "label_en": "Zika Virus Infection",
+    "ontology": "MeSH"
+  },
+  "zinc": {
+    "code": "D015038",
+    "concept_type": "drug",
+    "label_en": "Zinc",
+    "ontology": "MeSH"
+  },
+  "zinco": {
+    "code": "D015038",
+    "concept_type": "drug",
+    "label_en": "Zinc",
+    "ontology": "MeSH"
+  },
+  "éclampsie": {
+    "code": "D004489",
+    "concept_type": "disease",
+    "label_en": "Eclampsia",
+    "ontology": "MeSH"
+  },
+  "éducation pour la santé": {
+    "code": "D006291",
+    "concept_type": "intervention",
+    "label_en": "Health Education",
+    "ontology": "MeSH"
+  },
+  "éfavirenz": {
+    "code": "D019757",
+    "concept_type": "drug",
+    "label_en": "Efavirenz",
+    "ontology": "MeSH"
+  },
+  "éléphantiasis": {
+    "code": "D017124",
+    "concept_type": "disease",
+    "label_en": "Elephantiasis, Filarial",
+    "ontology": "MeSH"
+  },
+  "épilepsie": {
+    "code": "D004827",
+    "concept_type": "disease",
+    "label_en": "Epilepsy",
+    "ontology": "MeSH"
+  },
+  "éruption cutanée": {
+    "code": "D005076",
+    "concept_type": "symptom",
+    "label_en": "Exanthema",
+    "ontology": "MeSH"
+  },
+  "éthambutol": {
+    "code": "D004994",
+    "concept_type": "drug",
+    "label_en": "Ethambutol",
+    "ontology": "MeSH"
+  },
+  "œdème": {
+    "code": "D004487",
+    "concept_type": "symptom",
+    "label_en": "Edema",
+    "ontology": "MeSH"
+  }
+}

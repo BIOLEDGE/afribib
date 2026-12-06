@@ -87,6 +87,7 @@ class Entity:
     ontology: str | None = None
     code: str | None = None
     confidence: float = 1.0
+    concept_type: str | None = None
 
 
 @dataclass
@@ -105,15 +106,72 @@ class GazetteerNER:
         for iso2, names in AFRICAN_COUNTRIES.items():
             for name in names:
                 for m in re.finditer(re.escape(name), lowered, flags=re.IGNORECASE):
+                    if any(m.start() < e.end and e.start < m.end()
+                           for e in result.entities):
+                        continue
                     result.entities.append(Entity(m.group(0), "COUNTRY", m.start(), m.end()))
                     if iso2 not in result.countries_iso2:
                         result.countries_iso2.append(iso2)
+        pop_matches = []
         for pop_id, pattern in POPULATION_PATTERNS.items():
             for m in re.finditer(pattern, lowered, flags=re.IGNORECASE):
-                result.entities.append(Entity(m.group(0), "POPULATION", m.start(), m.end()))
-                if pop_id not in result.populations:
-                    result.populations.append(pop_id)
+                pop_matches.append((m.start(), -m.end(), m, pop_id))
+        for start, neg_end, m, pop_id in sorted(pop_matches):
+            end = -neg_end
+            if any(start < e.end and e.start < end for e in result.entities):
+                continue
+            result.entities.append(Entity(m.group(0), "POPULATION", start, end))
+            if pop_id not in result.populations:
+                result.populations.append(pop_id)
         return result
+
+
+class DictionaryNER:
+    """NER par dictionnaire : applique directement les alias ontologiques au texte.
+
+    Couvre le français et l'anglais sans modèle lourd ; complémentaire de spaCy
+    (qui détecte les entités hors dictionnaire). Correspondance par plus longue
+    occurrence, insensible à la casse, frontières de mots.
+    """
+
+    MIN_TERM_LEN = 3
+
+    def __init__(self) -> None:
+        self._regex = None
+        self._by_term = {}
+        self.reload()
+
+    def reload(self) -> None:
+        self._by_term = {}
+        if ALIASES_PATH.exists():
+            self._by_term = {
+                k.lower().strip(): v
+                for k, v in json.loads(ALIASES_PATH.read_text(encoding="utf-8")).items()
+                if len(k.strip()) >= self.MIN_TERM_LEN
+            }
+        if self._by_term:
+            alternation = "|".join(
+                re.escape(t) for t in sorted(self._by_term, key=len, reverse=True))
+            self._regex = re.compile(
+                rf"(?<!\w)({alternation})(?!\w)", flags=re.IGNORECASE)
+        else:
+            self._regex = None
+
+    def extract(self, text_in: str) -> list[Entity]:
+        if self._regex is None or not text_in:
+            return []
+        found: list[Entity] = []
+        for m in self._regex.finditer(text_in):
+            term = m.group(1).lower()
+            info = self._by_term[term]
+            if any(m.start() < e.end and e.start < m.end() for e in found):
+                continue
+            found.append(Entity(
+                m.group(1), info.get("label_en") or m.group(1),
+                m.start(), m.end(),
+                ontology=info.get("ontology"), code=info.get("code"),
+                concept_type=info.get("concept_type"), confidence=0.95))
+        return found
 
 
 class SciSpacyNER:
@@ -163,6 +221,7 @@ class ConceptResolver:
             entity.ontology = hit["ontology"]
             entity.code = hit["code"]
             entity.label = hit.get("label_en") or entity.text
+            entity.concept_type = hit.get("concept_type")
             entity.confidence = 1.0
         return entity
 
@@ -170,11 +229,15 @@ class ConceptResolver:
 class NerPipeline:
     def __init__(self) -> None:
         self.gazetteer = GazetteerNER()
+        self.dictionary = DictionaryNER()
         self.model = SciSpacyNER()
         self.resolver = ConceptResolver()
 
     def run(self, text_in: str) -> NerResult:
         result = self.gazetteer.extract(text_in)
+        for ent in self.dictionary.extract(text_in):
+            if not any(ent.start < e.end and e.start < ent.end for e in result.entities):
+                result.entities.append(ent)
         for ent in self.model.extract(text_in):
             if not any(ent.start < e.end and e.start < ent.end for e in result.entities):
                 result.entities.append(self.resolver.resolve(ent))

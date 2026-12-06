@@ -55,8 +55,9 @@ frontend/mockups/           # maquettes HTML : recherche, résultats, fiche, das
 
 ## Étapes suivantes
 
-1. Charger les pays africains (seed SQL à générer depuis GeoNames).
+1. Données de référence incluses et chargées automatiquement au premier `docker compose up` :
+   - `backend/sql/seed_countries.sql` : 54 entités géographiques africaines (UN + Sahara occidental) avec noms FR/EN/PT et région ;
+   - `backend/app/services/nlp/concepts_aliases.json` : 475 alias -> 188 concepts alignés (MeSH pour maladies/médicaments/symptômes/interventions/populations, NCBI Taxonomy pour les pathogènes). **Codes à valider** contre le MeSH Browser / NCBI Taxonomy avant production ; étendre via l'interface d'annotation.
 2. Créer l'index OpenSearch (auto-create au premier POST /v1/search).
 3. Brancher `translate_natural_query` (LLM/seq2seq) dans `services/opensearch.py`.
-4. Entraîner/charger les modèles NER (scispaCy EN, CamemBERT FR) et remplir
-   `concepts_aliases.json` (alignement MeSH/DO/ChEBI/Taxonomy).
+4. Charger les modèles NER lourds (scispaCy EN, CamemBERT FR) — le NER par dictionnaire (`DictionaryNER`) fonctionne déjà seul pour FR/EN.

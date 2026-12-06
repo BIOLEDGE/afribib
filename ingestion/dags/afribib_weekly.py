@@ -198,7 +198,7 @@ def run_nlp(**context):
                     VALUES (:ont, :code, :label, :ctype)
                     ON CONFLICT (ontology, code) DO NOTHING
                 """), {"ont": ent.ontology, "code": ent.code, "label": ent.text,
-                       "ctype": _concept_type(ent.label)})
+                       "ctype": ent.concept_type or _concept_type(ent.label)})
                 conn.execute(sqltext("""
                     INSERT INTO article_concept (article_id, concept_id,
                                                  extracted_from, method, confidence)
