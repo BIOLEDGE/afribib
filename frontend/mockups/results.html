@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AfriBib — Résultats</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Aller au contenu</a>
+<header class="appbar">
+  <span class="logo">AfriBib</span>
+  <nav aria-label="Navigation principale">
+    <a href="search.html">Recherche</a>
+    <a href="dashboard.html">Tableaux de bord</a>
+    <a href="#">Ma bibliothèque</a>
+  </nav>
+  <div class="lang-switch" role="group" aria-label="Langue de l'interface">
+    <button aria-pressed="true">FR</button><button aria-pressed="false">EN</button><button aria-pressed="false">PT</button>
+  </div>
+</header>
+
+<main id="main">
+  <form role="search" style="display:flex; gap:0.5rem; margin-bottom:1rem;">
+    <input type="search" value="paludisme résistant enfant Sénégal" aria-label="Requête"
+      style="flex:1; padding:0.6rem 0.9rem; border:1px solid var(--border); border-radius:8px;">
+    <button class="btn">Rechercher</button>
+  </form>
+  <p style="color:var(--muted); font-size:0.88rem;">
+    Requête interprétée : <code>concepts.disease:(paludisme) AND countries:(SEN) AND year:[2015 TO *]</code>
+    · <a href="#">modifier</a> · 1 248 résultats
+  </p>
+
+  <div class="layout-2col">
+    <aside class="facet" aria-label="Filtres et facettes">
+      <div class="card">
+        <h3>Année</h3>
+        <ul>
+          <li><label><input type="checkbox"> 2023</label><span class="count">184</span></li>
+          <li><label><input type="checkbox"> 2022</label><span class="count">167</span></li>
+          <li><label><input type="checkbox"> 2021</label><span class="count">142</span></li>
+        </ul>
+        <h3>Pays d'étude</h3>
+        <ul>
+          <li><label><input type="checkbox" checked> Sénégal</label><span class="count">312</span></li>
+          <li><label><input type="checkbox"> Mali</label><span class="count">204</span></li>
+          <li><label><input type="checkbox"> Nigéria</label><span class="count">198</span></li>
+        </ul>
+        <h3>Maladie (MeSH/MaSH)</h3>
+        <ul>
+          <li><label><input type="checkbox"> Paludisme</label><span class="count">1 024</span></li>
+          <li><label><input type="checkbox"> Paludisme à P. falciparum</label><span class="count">486</span></li>
+        </ul>
+        <h3>Journal</h3>
+        <ul>
+          <li><label><input type="checkbox"> Mali Médical</label><span class="count">96</span></li>
+          <li><label><input type="checkbox"> Médecine d'Afrique Noire</label><span class="count">74</span></li>
+        </ul>
+        <h3>Accès</h3>
+        <ul>
+          <li><label><input type="checkbox"> Accès libre</label><span class="count">872</span></li>
+          <li><label><input type="checkbox"> Texte intégral disponible</label><span class="count">651</span></li>
+        </ul>
+      </div>
+    </aside>
+
+    <section aria-label="Résultats de recherche">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.8rem;">
+        <label>Trier par :
+          <select aria-label="Tri des résultats">
+            <option>Pertinence</option><option>Date (récent)</option><option>Citations</option>
+          </select>
+        </label>
+        <span>
+          <button class="btn secondary">Sélection (0)</button>
+          <button class="btn secondary">Exporter RIS / BibTeX / CSV</button>
+        </span>
+      </div>
+
+      <article class="card result">
+        <input type="checkbox" aria-label="Sélectionner cet article" style="float:right;">
+        <h3><a href="article.html">Épidémiologie de la <mark>résistance</mark> aux antipaludiques chez l'<mark>enfant</mark> au <mark>Sénégal</mark></a> <span class="badge">trad. auto.</span></h3>
+        <p class="meta">Diarra A., Ndiaye M., Sy O. et al. · <em>Médecine d'Afrique Noire</em> · 2022 · Vol. 69(4) · Étude originale</p>
+        <p style="margin:0.3rem 0;">
+          <span class="badge oa">Accès libre</span>
+          <span class="badge entity">Maladie : paludisme</span>
+          <span class="badge entity">Pathogène : P. falciparum</span>
+          <span class="badge entity">Médicament : artémisinine</span>
+          <span class="badge entity">Pays : Sénégal</span>
+        </p>
+        <p style="font-size:0.9rem; color:var(--muted);">… la proportion de souches présentant des marqueurs de <mark>résistance</mark> à la <mark>artémisinine</mark> a augmenté chez les <mark>enfants</mark> de moins de cinq ans…</p>
+      </article>
+
+      <article class="card result">
+        <input type="checkbox" aria-label="Sélectionner cet article" style="float:right;">
+        <h3><a href="article.html">Prevalence of <mark>malaria</mark> drug <mark>resistance</mark> markers in Dakar region</a></h3>
+        <p class="meta">Faye B., Gueye S. · <em>Dakar Medical</em> · 2020 · Vol. 65(2) · Étude originale</p>
+        <p style="margin:0.3rem 0;">
+          <span class="badge">Payant</span>
+          <span class="badge entity">Maladie : paludisme</span>
+          <span class="badge entity">Population : enfants &lt; 5 ans</span>
+        </p>
+      </article>
+
+      <nav aria-label="Pagination" style="display:flex; gap:0.5rem; justify-content:center; margin-top:1rem;">
+        <button class="btn secondary" aria-label="Page précédente">←</button>
+        <span style="padding:0.55rem 1rem;">Page 1 / 63</span>
+        <button class="btn secondary" aria-label="Page suivante">→</button>
+      </nav>
+    </section>
+  </div>
+</main>
+<footer>AfriBib · <a href="#">API publique</a> · <a href="#">OAI-PMH</a></footer>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AfriBib — Tableaux de bord analytiques</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .chart { background: var(--surface); border:1px solid var(--border); border-radius:10px; padding:1rem; margin-bottom:1rem; }
+  .bar { background: var(--primary); height:14px; border-radius:4px; }
+  .row { display:grid; grid-template-columns: 160px 1fr 70px; gap:0.6rem; align-items:center; margin:0.3rem 0; font-size:0.9rem; }
+  .tabs { display:flex; gap:0.5rem; margin-bottom:1rem; }
+  .tabs button { border:1px solid var(--border); background:var(--surface); padding:0.4rem 1rem; border-radius:6px; cursor:pointer; }
+  .tabs button[aria-selected="true"] { background:var(--primary); color:#fff; border-color:var(--primary); }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Aller au contenu</a>
+<header class="appbar">
+  <span class="logo">AfriBib</span>
+  <nav aria-label="Navigation principale">
+    <a href="search.html">Recherche</a>
+    <a href="dashboard.html" aria-current="page">Tableaux de bord</a>
+  </nav>
+</header>
+
+<main id="main">
+  <h1>Tableaux de bord analytiques</h1>
+  <div class="tabs" role="tablist" aria-label="Vues analytiques">
+    <button role="tab" aria-selected="true">Production par pays</button>
+    <button role="tab" aria-selected="false">Maladies émergentes</button>
+    <button role="tab" aria-selected="false">Collaborations</button>
+    <button role="tab" aria-selected="false">Supervision ingestion</button>
+  </div>
+
+  <section class="chart" aria-label="Production scientifique par pays">
+    <h2>Production scientifique par pays — 10 dernières années</h2>
+    <p style="color:var(--muted); font-size:0.88rem;">Nombre d'articles indexés par année et par pays (cliquer un pays filtre la recherche).</p>
+    <div class="row"><span>Nigéria</span><div class="bar" style="width:100%"></div><span>12 480</span></div>
+    <div class="row"><span>Afrique du Sud</span><div class="bar" style="width:86%"></div><span>10 730</span></div>
+    <div class="row"><span>Éthiopie</span><div class="bar" style="width:61%"></div><span>7 612</span></div>
+    <div class="row"><span>Kenya</span><div class="bar" style="width:55%"></div><span>6 880</span></div>
+    <div class="row"><span>Sénégal</span><div class="bar" style="width:34%"></div><span>4 211</span></div>
+    <div class="row"><span>Mali</span><div class="bar" style="width:26%"></div><span>3 274</span></div>
+    <div class="row"><span>Côte d'Ivoire</span><div class="bar" style="width:22%"></div><span>2 703</span></div>
+  </section>
+
+  <div class="layout-2col">
+    <section class="chart" aria-label="Maladies émergentes">
+      <h2>Maladies les plus étudiées (5 dernières années)</h2>
+      <div class="row"><span>Paludisme</span><div class="bar" style="width:92%"></div><span>18 940</span></div>
+      <div class="row"><span>VIH/sida</span><div class="bar" style="width:78%"></div><span>16 210</span></div>
+      <div class="row"><span>COVID-19</span><div class="bar" style="width:64%"></div><span>13 302</span></div>
+      <div class="row"><span>Tuberculose</span><div class="bar" style="width:51%"></div><span>10 590</span></div>
+      <div class="row"><span>Dengue</span><div class="bar" style="width:29%"></div><span>6 010</span></div>
+      <p style="color:var(--muted); font-size:0.82rem;">Croissance marquée : dengue +38 %/an, mpox +210 %/an.</p>
+    </section>
+
+    <section class="chart" aria-label="Collaborations inter-pays">
+      <h2>Collaborations inter-pays</h2>
+      <table class="data">
+        <thead><tr><th>Paire de pays</th><th>Articles conjoints</th><th>Tendance</th></tr></thead>
+        <tbody>
+          <tr><td>Sénégal ↔ France</td><td>1 204</td><td>+6 %</td></tr>
+          <tr><td>Nigéria ↔ États-Unis</td><td>987</td><td>+9 %</td></tr>
+          <tr><td>Mali ↔ Pays-Bas</td><td>540</td><td>+3 %</td></tr>
+          <tr><td>Kenya ↔ Royaume-Uni</td><td>1 530</td><td>+11 %</td></tr>
+          <tr><td>Sénégal ↔ Mali</td><td>310</td><td>+14 %</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <section class="chart" aria-label="Supervision de l'ingestion">
+    <h2>Supervision de l'ingestion (7 derniers jours)</h2>
+    <table class="data">
+      <thead><tr><th>Source</th><th>Dernier run</th><th>Statut</th><th>Ajoutés</th><th>MAJ</th><th>Doublons</th><th>Erreurs</th></tr></thead>
+      <tbody>
+        <tr><td>AJOL</td><td>2025-01-05 02:14</td><td><span class="badge oa">success</span></td><td>1 842</td><td>307</td><td>2 615</td><td>3</td></tr>
+        <tr><td>AFRO/IMA</td><td>2025-01-05 02:41</td><td><span class="badge oa">success</span></td><td>912</td><td>88</td><td>1 340</td><td>0</td></tr>
+        <tr><td>scienceafrique</td><td>2025-01-05 02:52</td><td><span class="badge">partial</span></td><td>14</td><td>2</td><td>9</td><td>1</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top:0.6rem;">
+      <button class="btn secondary">Relancer une source</button>
+      <button class="btn secondary">Voir le journal d'ingestion</button>
+    </p>
+  </section>
+</main>
+<footer>AfriBib · données pré-calculées chaque nuit (vues matérialisées)</footer>
+</body>
+</html>

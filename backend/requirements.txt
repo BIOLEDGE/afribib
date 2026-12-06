@@ -1,0 +1,16 @@
+fastapi==0.115.*
+uvicorn[standard]==0.32.*
+sqlalchemy==2.0.*
+psycopg[binary]==3.2.*
+pydantic==2.9.*
+pydantic-settings==2.6.*
+opensearch-py==2.8.*
+python-jose[cryptography]==3.3.*
+passlib[bcrypt]==1.7.*
+httpx==0.27.*
+rispy==0.8.*
+bibtexparser==1.4.*
+celery==5.4.*
+redis==5.2.*
+spacy==3.8.*
+scispacy  # pinned separately: pip install https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.5.7/en_ner_bc5cdr_md-0.5.1.tar.gz

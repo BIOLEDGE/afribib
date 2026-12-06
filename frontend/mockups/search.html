@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AfriBib — Recherche</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Aller au contenu</a>
+<header class="appbar">
+  <span class="logo">AfriBib</span>
+  <nav aria-label="Navigation principale">
+    <a href="search.html" aria-current="page">Recherche</a>
+    <a href="dashboard.html">Tableaux de bord</a>
+    <a href="#">Profil chercheur</a>
+    <a href="#">Ma bibliothèque</a>
+  </nav>
+  <div class="lang-switch" role="group" aria-label="Langue de l'interface">
+    <button aria-pressed="true">FR</button>
+    <button aria-pressed="false">EN</button>
+    <button aria-pressed="false">PT</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="card" style="text-align:center; padding:3rem 1.5rem;">
+    <h1>Rechercher dans la littérature biomédicale africaine</h1>
+    <p class="sr-only">Barre de recherche principale</p>
+    <form role="search" style="display:flex; gap:0.5rem; max-width:720px; margin:1.5rem auto;">
+      <input type="search" aria-label="Requête de recherche"
+        placeholder="ex. études sur le paludisme résistant chez l'enfant au Sénégal depuis 2015"
+        style="flex:1; padding:0.75rem 1rem; border:1px solid var(--border); border-radius:8px; font-size:1rem;">
+      <button class="btn" type="submit">Rechercher</button>
+      <a class="btn secondary" href="results.html">Recherche avancée</a>
+    </form>
+    <p style="color:var(--muted); font-size:0.9rem;">
+      La recherche en langage naturel est traduite en requête structurée — vous pourrez la vérifier avant exécution.
+    </p>
+    <div style="display:flex; gap:0.5rem; justify-content:center; flex-wrap:wrap; margin-top:1rem;">
+      <span class="badge">paludisme</span>
+      <span class="badge">VIH</span>
+      <span class="badge">tuberculose</span>
+      <span class="badge">onchocercose</span>
+      <span class="badge">santé maternelle</span>
+      <span class="badge">COVID-19</span>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Recherche avancée</h2>
+    <form>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1rem;">
+        <label>Titre<br><input type="text" placeholder="title:(palu*)" style="width:100%; padding:0.5rem;"></label>
+        <label>Auteur<br><input type="text" placeholder="author:Diarra" style="width:100%; padding:0.5rem;"></label>
+        <label>Maladie<br><input type="text" placeholder="disease:malaria" style="width:100%; padding:0.5rem;"></label>
+        <label>Pays<br>
+          <select style="width:100%; padding:0.5rem;">
+            <option>Tous</option><option>Sénégal</option><option>Mali</option><option>Nigéria</option>
+          </select>
+        </label>
+        <label>Année (min)<br><input type="number" placeholder="2015" style="width:100%; padding:0.5rem;"></label>
+        <label>Type d'étude<br>
+          <select style="width:100%; padding:0.5rem;">
+            <option>Tous</option><option>Étude originale</option><option>Revue</option>
+            <option>Étude de cas</option><option>Méta-analyse</option>
+          </select>
+        </label>
+      </div>
+      <p style="margin:1rem 0 0;">
+        <button class="btn" type="submit">Appliquer</button>
+        <span style="color:var(--muted); font-size:0.85rem;">
+          Opérateurs AND / OR / NOT, troncature *, phrases "exactes", proximité ~5
+        </span>
+      </p>
+    </form>
+  </section>
+</main>
+<footer>AfriBib — conformité RGPD · accessibilité WCAG 2.1 AA · <a href="#">Politique d'utilisation des données</a></footer>
+</body>
+</html>
